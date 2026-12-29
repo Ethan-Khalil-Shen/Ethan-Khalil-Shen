@@ -30,7 +30,7 @@ Also public: [**london-theatre-ticket-alerts**](https://github.com/Ethan-Khalil-
 
 ## 🔬 Research Experience
 
-- **Research Assistant**, Shenzhen Medical Academy of Research and Translation (SMART) · Summer 2025 — built Python tools to automate repetitive steps in biomedical signal analysis, organise analysis outputs and support visual quality checks (pandas, NumPy, SciPy, Matplotlib, Plotly).
+- **Research Assistant**, Shenzhen Medical Academy of Research and Translation (SMART) · Summer 2025 — built Python tools to automate repetitive steps in experimental ECG analysis, organise analysis outputs and support visual quality checks (pandas, NumPy, SciPy, Matplotlib, Plotly).
 
 ---
 
