@@ -21,7 +21,7 @@ I build **native macOS apps** and **AI tools**: menu bar utilities, glassmorphic
 | [**link-hub**](https://github.com/Ethan-Khalil-Shen/link-hub) | A native macOS glassmorphic floating desktop launcher panel. | SwiftUI + AppKit | Showcase · proprietary |
 | [**button-hub**](https://github.com/Ethan-Khalil-Shen/button-hub) | A desktop panel of quick-action buttons that run scripts, open links, files or apps in the background, with live progress and result states. | Swift (AppKit + SwiftUI) | Showcase · proprietary |
 | [**status-hub**](https://github.com/Ethan-Khalil-Shen/status-hub) | A small desktop panel that gathers the menu bar items of companion apps in one place, so they stay visible and clickable when the menu bar is crowded. | Swift (AppKit) | Showcase · proprietary |
-| [**luma-london-ai**](https://github.com/Ethan-Khalil-Shen/luma-london-ai) | A daily digest of AI events in London listed on Luma. | Python | Open source · MIT |
+| [**luma-events-ai**](https://github.com/Ethan-Khalil-Shen/luma-events-ai) | A daily digest of AI events from Luma for any city you choose. | Python | Open source · MIT |
 
 Also public: [**london-theatre-ticket-alerts**](https://github.com/Ethan-Khalil-Shen/london-theatre-ticket-alerts) — scheduled reminders for London theatre discount tickets (lotteries, Rush, on-sale days) and web-page monitoring for availability and prices, delivered to your phone via ntfy. It never buys tickets for you. · Python · Source available · PolyForm Noncommercial 1.0.0
 
@@ -49,6 +49,6 @@ Some projects on this profile are published as **showcase repositories**: their 
 
 - `weekly-plan`, `link-hub`, `button-hub` and `status-hub` are **all rights reserved**.
 - `london-theatre-ticket-alerts` is source-available under the **PolyForm Noncommercial License 1.0.0**; commercial use requires a separate license.
-- `claude-usage-bar` and `luma-london-ai` are open source under the **MIT License**.
+- `claude-usage-bar` and `luma-events-ai` are open source under the **MIT License**.
 
 For commercial licensing, collaboration or other enquiries, please reach out via [LinkedIn](https://www.linkedin.com/in/ethan-shen-b1aa07395/) or [ethankshen.com](https://ethankshen.com).
