@@ -1,6 +1,6 @@
 # Hi, I'm Ethan Shen 👋
 
-**Ethan Khalil Shen** · MSc Artificial Intelligence Applications & Innovation at **Imperial College London** · BSc (Hons) Statistics at the **University of Nottingham** (2024–2026) & **University of Nottingham Ningbo China** (2022–2024)
+**Independent Developer & AI Product Builder** · MSc Artificial Intelligence Applications & Innovation at **Imperial College London** · BSc (Hons) Statistics at the **University of Nottingham** (2024–2026) & **University of Nottingham Ningbo China** (2022–2024)
 
 I build **native macOS apps** and **AI tools**: menu bar utilities, glassmorphic desktop panels, and small automation tools that run quietly in the background.
 
